@@ -2,7 +2,7 @@
 
 A sample of the audit I run on a company's revenue tools. **The company, Larkfield, and all of its data are made up.**
 
-Open `index.html` to see the report: a system map, a ranked fix list and a preview of every change.
+**[See the live report →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** a system map, a ranked fix list and a preview of every change.
 
 ## Run it yourself
 
