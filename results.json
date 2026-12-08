@@ -1,0 +1,112 @@
+{
+ "leads": {
+  "since": 107,
+  "misrouted": 30,
+  "unanswered": 25,
+  "others": 77,
+  "others_unanswered": 0,
+  "others_median_hours": 5.7,
+  "ids": [
+   "L107",
+   "L108",
+   "L109",
+   "L111",
+   "L114",
+   "L118",
+   "L122",
+   "L125",
+   "L134",
+   "L136",
+   "L143",
+   "L148",
+   "L154",
+   "L156",
+   "L157",
+   "L159",
+   "L163",
+   "L165",
+   "L172",
+   "L179",
+   "L183",
+   "L185",
+   "L190",
+   "L197",
+   "L200"
+  ]
+ },
+ "revenue": {
+  "crm": 98220,
+  "billing": 88190,
+  "gap": 10030,
+  "double_counted": 3220,
+  "canceled": 5810,
+  "canceled_count": 9,
+  "price": 1000,
+  "price_count": 18,
+  "no_billing": 0
+ },
+ "past_due": {
+  "count": 11,
+  "monthly": 7190,
+  "over_30": 5,
+  "spellings": [
+   "Past Due",
+   "past due",
+   "past_due"
+  ],
+  "exact_match": 2
+ },
+ "ai": {
+  "human_edits": 46,
+  "overwritten": 25
+ },
+ "pipeline": {
+  "open": 68,
+  "value": 558240,
+  "past": 31,
+  "quiet": 25,
+  "either": 31,
+  "either_value": 219480,
+  "both": 25
+ },
+ "duplicates": {
+  "groups": 19,
+  "extra": 19,
+  "records": 249,
+  "exact_match": 10
+ },
+ "healthy": {
+  "won": 32,
+  "in_billing": 32
+ },
+ "preview": [
+  [
+   "L107",
+   "Owner",
+   "Tom Reyes",
+   "Ana Ruiz",
+   "Owner left the company"
+  ],
+  [
+   "C002",
+   "Monthly revenue",
+   "$690",
+   "$0",
+   "Canceled in billing"
+  ],
+  [
+   "C023",
+   "Monthly revenue",
+   "$490",
+   "$390",
+   "Billing owns this number"
+  ],
+  [
+   "D053",
+   "Next step",
+   "Follow up with prospect",
+   "Call Friday",
+   "AI replaced Ben Cole\u2019s note"
+  ]
+ ]
+}
