@@ -71,7 +71,7 @@ good = dict(won=len(won), in_billing=sum(dom(C[d["company_id"]]["domain"]) in B 
 
 # A preview of fixes. Nothing here is ever applied.
 prev = []
-l = next(l for l in mis if not l["first_contact"]); prev.append([l["request_id"], "Owner", l["owner"], "Ana Ruiz", "Owner left the company"])
+l = next(l for l in mis if not l["first_contact"]); prev.append([l["request_id"], "Owner", l["owner"], "Rep A", "Owner left the company"])
 c = g[sorted(canceled)[0]][0]; prev.append([c["company_id"], "Monthly revenue", f"${int(c['monthly_revenue']):,}", "$0", "Canceled in billing"])
 d = sorted(d for d, v in diff.items() if v > 0)[0]; c = g[d][0]; prev.append([c["company_id"], "Monthly revenue", f"${int(c['monthly_revenue']):,}", f"${int(B[d]['monthly_revenue']):,}", "Billing owns this number"])
 a, b = over[0]; prev.append([a["deal_id"], "Next step", b["new_value"], a["new_value"], f"AI replaced {a['changed_by']}’s note"])

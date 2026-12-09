@@ -1,10 +1,10 @@
-"""Creates made-up data for a made-up company, Larkfield. Same seed, same data."""
+"""Creates made-up data for a made-up example company. Same seed, same data."""
 import csv, random
 from datetime import datetime, timedelta as td
 from pathlib import Path
 R = random.Random(34); D = Path(__file__).parent / "data"
 NOW = datetime(2026, 11, 30, 17); LEFT = datetime(2026, 10, 14)
-REPS = ["Ana Ruiz", "Ben Cole", "Priya Shah"]; GONE = "Tom Reyes"
+REPS = ["Rep A", "Rep B", "Rep C"]; GONE = "Former rep"
 day = lambda d: d.strftime("%Y-%m-%d"); ts = lambda d: d.strftime("%Y-%m-%d %H:%M")
 def save(name, rows):
     with open(D / name, "w", newline="") as f:
